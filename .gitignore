@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.firebase/
+face_door/known/*.jpg
+face_door/known/*.jpeg
+face_door/known/*.png
+face_door/debug/*.jpg
+face_door/patients.json
